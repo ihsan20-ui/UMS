@@ -1,11 +1,11 @@
-import { useAuth } from "@/hooks/use-auth";
-import { AppLayout } from "@/components/layout/AppLayout";
+import { useAuth } from "../hooks/use-auth";
+import { AppLayout } from "../components/layout/AppLayout";
 import { useUpdateUser } from "@workspace/api-client-react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
-import { useToast } from "@/hooks/use-toast";
-import { getInitials } from "@/lib/utils";
+import { useToast } from "../hooks/use-toast";
+import { getInitials } from "../lib/utils";
 import { Save, UserCircle } from "lucide-react";
 import { useQueryClient } from "@tanstack/react-query";
 

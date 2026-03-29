@@ -1,9 +1,9 @@
 import { useGetProfessorDashboard } from "@workspace/api-client-react";
-import { AppLayout } from "@/components/layout/AppLayout";
-import { StatCard } from "@/components/ui/stat-card";
-import { PageLoader } from "@/components/ui/spinner";
+import { AppLayout } from "../../components/layout/AppLayout";
+import { StatCard } from "../../components/ui/stat-card";
+import { PageLoader } from "../../components/ui/spinner";
 import { Users, BookOpen, CheckCircle, Clock } from "lucide-react";
-import { formatDate } from "@/lib/utils";
+import { formatDate } from "../../lib/utils";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 

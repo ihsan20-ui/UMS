@@ -1,7 +1,7 @@
 import { useGetStudentDashboard } from "@workspace/api-client-react";
-import { AppLayout } from "@/components/layout/AppLayout";
-import { StatCard } from "@/components/ui/stat-card";
-import { PageLoader } from "@/components/ui/spinner";
+import { AppLayout } from "../../components/layout/AppLayout";
+import { StatCard } from "../../components/ui/stat-card";
+import { PageLoader } from "../../components/ui/spinner";
 import { BookOpen, GraduationCap, Percent, TrendingUp } from "lucide-react";
 import { motion } from "framer-motion";
 import { Link } from "wouter";

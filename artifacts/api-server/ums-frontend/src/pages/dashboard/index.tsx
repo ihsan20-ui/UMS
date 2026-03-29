@@ -1,8 +1,8 @@
-import { useAuth } from "@/hooks/use-auth";
+import { useAuth } from "../../hooks/use-auth";
 import AdminDashboard from "./admin";
 import ProfessorDashboard from "./professor";
 import StudentDashboard from "./student";
-import { PageLoader } from "@/components/ui/spinner";
+import { PageLoader } from "../../components/ui/spinner";
 
 export default function DashboardRouter() {
   const { user, isLoading } = useAuth();

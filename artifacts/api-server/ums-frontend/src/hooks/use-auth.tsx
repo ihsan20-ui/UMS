@@ -1,7 +1,7 @@
 import { createContext, useContext, ReactNode, useEffect, useState } from "react";
 import { useLocation } from "wouter";
 import { useGetMe, login as apiLogin, type User, type LoginRequest } from "@workspace/api-client-react";
-import { useToast } from "@/hooks/use-toast";
+import { useToast } from "../hooks/use-toast";
 
 interface AuthContextType {
   user: User | null; isLoading: boolean;
